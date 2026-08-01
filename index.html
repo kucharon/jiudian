@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#173f38" />
+    <title>铂菲朗·致美酒店</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css?v=20260801-chat-bubble-width" />
+  </head>
+  <body>
+    <div class="desktop-copy" aria-hidden="true">
+      <span class="eyebrow">PERFECTLY BEAUTIFUL STAY</span>
+      <h1>致意每一次抵达，<br />成就每一段美好。</h1>
+      <p>订房、点餐、住店服务与无感退房，<br />从抵达到离店，始终贴心相伴。</p>
+      <div class="brand-mark">铂菲朗 <small>BOFEILANG HOTEL</small></div>
+    </div>
+
+    <div class="app-shell" id="appShell">
+      <div class="ios-status-bar" aria-label="iOS 状态栏">
+        <strong id="iosStatusTime">9:41</strong>
+        <div class="ios-status-icons" aria-hidden="true">
+          <span class="ios-cellular"><i></i><i></i><i></i><i></i></span>
+          <svg class="ios-wifi" viewBox="0 0 18 14" focusable="false">
+            <path d="M1 4.5C5.7.5 12.3.5 17 4.5M4 7.5c2.9-2.3 7.1-2.3 10 0M7 10.3c1.2-.9 2.8-.9 4 0"></path>
+            <circle cx="9" cy="12.2" r="1"></circle>
+          </svg>
+          <span class="ios-battery"><i></i></span>
+        </div>
+      </div>
+      <header class="app-header">
+        <button class="icon-button back-button hidden" id="backButton" aria-label="返回">←</button>
+        <button class="property-switcher" id="propertySwitcher">
+          <span class="property-dot"></span>
+          <span id="propertyName">铂菲朗·致美酒店</span>
+          <span class="chevron">⌄</span>
+        </button>
+        <button class="icon-button" id="noticeButton" aria-label="消息">
+          <span class="bell" aria-hidden="true">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"></path>
+              <path d="M10 21h4"></path>
+            </svg>
+          </span><span class="notice-dot"></span>
+        </button>
+      </header>
+
+      <main id="app" tabindex="-1" aria-live="polite"></main>
+
+      <nav class="bottom-nav" id="bottomNav" aria-label="主导航">
+        <button class="nav-item active" data-view="home"><span>⌂</span><b>首页</b></button>
+        <button class="nav-item" data-view="dining"><span>◎</span><b>订餐</b></button>
+        <button class="nav-item nav-service" data-view="service" data-concierge-nav aria-label="打开致美管家"><span>✦</span><b>服务</b></button>
+        <button class="nav-item" data-view="orders"><span>▤</span><b>订单</b></button>
+        <button class="nav-item" data-view="profile"><span>○</span><b>我的</b></button>
+      </nav>
+
+      <div class="modal-layer" id="modalLayer" aria-hidden="true">
+        <div class="modal-card" id="modalCard"></div>
+      </div>
+      <div class="toast" id="toast" role="status"></div>
+    </div>
+
+    <aside class="chat-panel" id="chatPanel" aria-hidden="true">
+      <div class="chat-head">
+        <button class="icon-button" id="closeChat" aria-label="关闭">↓</button>
+        <div class="chat-agent">
+          <span class="agent-avatar">✦</span>
+          <div><strong>致美管家</strong><small><i></i> AI 在线 · 可转人工</small></div>
+        </div>
+        <button class="human-button" id="humanButton">转人工</button>
+      </div>
+      <div class="chat-context" id="chatContext"></div>
+      <div class="chat-messages" id="chatMessages"></div>
+      <form class="chat-composer" id="chatForm">
+        <button type="button" class="composer-plus">+</button>
+        <input id="chatInput" autocomplete="off" placeholder="告诉我您需要什么帮助" />
+        <button class="send-button" type="submit">↑</button>
+      </form>
+    </aside>
+
+    <script src="app.js?v=20260801-food-room-input" defer></script>
+  </body>
+</html>

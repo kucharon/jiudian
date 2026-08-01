@@ -1,0 +1,220 @@
+{
+  "hotel": {
+    "name": "铂菲朗·致美酒店",
+    "city": "城市中心",
+    "weather": "26° 多云",
+    "address": "酒店详细地址待运营配置",
+    "phone": "酒店服务电话待配置",
+    "checkIn": "14:00",
+    "checkOut": "12:00"
+  },
+  "member": {
+    "name": "林女士",
+    "phone": "138****6628",
+    "memberNo": "BF202608026628",
+    "level": "铂金会员",
+    "points": 2860,
+    "expiringPoints": 320,
+    "expiringDate": "2026-12-31",
+    "growth": 7600,
+    "nextLevelGrowth": 10000,
+    "nextLevel": "黑钻会员",
+    "coupons": 3,
+    "benefit": "延迟退房至14:00"
+  },
+  "benefits": [
+    { "icon": "◷", "title": "延迟退房", "value": "至14:00", "description": "视当日房态可享，入住期间可在线确认", "status": "本次可用" },
+    { "icon": "◎", "title": "致美双人早餐", "value": "2位/晚", "description": "仅限会员本人入住使用，营业时间 06:30–10:00", "status": "已匹配" },
+    { "icon": "✦", "title": "欢迎水果", "value": "1份/次", "description": "入住当日送至客房，可在住店服务中查询", "status": "已发放" },
+    { "icon": "◇", "title": "会员专享价", "value": "低至9折", "description": "通过官方小程序预订时自动匹配", "status": "长期有效" }
+  ],
+  "pointRecords": [
+    { "title": "致美行政房预订", "date": "2026-07-28 20:16", "change": "+1198", "type": "earn" },
+    { "title": "会员活动奖励", "date": "2026-07-15 10:00", "change": "+500", "type": "earn" },
+    { "title": "客房餐积分抵扣", "date": "2026-06-22 21:08", "change": "-300", "type": "use" },
+    { "title": "春季入住积分", "date": "2026-04-06 12:35", "change": "+1462", "type": "earn" }
+  ],
+  "coupons": [
+    { "id": "CPN100", "value": "100", "unit": "¥", "title": "客房满1000元减100元", "condition": "仅限小程序房费订单", "expiry": "2026-09-30", "status": "可使用" },
+    { "id": "CPNBF", "value": "2", "unit": "人", "title": "致美自助早餐券", "condition": "仅限在住期间使用", "expiry": "2026-08-31", "status": "可使用" },
+    { "id": "CPNDR", "value": "88", "unit": "折", "title": "客房餐专享折扣", "condition": "单笔消费满150元可用", "expiry": "2026-10-31", "status": "可使用" }
+  ],
+  "invoiceTitles": [
+    { "id": "INV001", "name": "杭州致远文化创意有限公司", "type": "企业", "taxNo": "91330106********8X", "email": "lin***@example.com", "isDefault": true },
+    { "id": "INV002", "name": "林女士", "type": "个人", "taxNo": "无需填写税号", "email": "lin***@example.com", "isDefault": false }
+  ],
+  "invoiceRecords": [
+    { "title": "住宿服务费", "order": "BKG202604060009", "amount": 1462, "date": "2026-04-07", "status": "已开票" }
+  ],
+  "guestProfile": {
+    "guestName": "林静",
+    "gender": "女士",
+    "phone": "138****6628",
+    "email": "lin***@example.com",
+    "preferredBed": "大床",
+    "preferredRoom": "高楼层、远离电梯",
+    "dietary": "少辣，无已知食物过敏",
+    "arrival": "预计 18:00–20:00 抵店"
+  },
+  "authorizations": [
+    { "id": "service", "title": "必要服务通知", "description": "支付、订单、工单和退房进度", "enabled": true, "locked": true },
+    { "id": "wechat", "title": "微信订阅消息", "description": "到店提醒、服务进度与权益到账", "enabled": true, "locked": false },
+    { "id": "marketing", "title": "会员活动与优惠", "description": "新品、促销和专属活动消息", "enabled": false, "locked": false },
+    { "id": "preference", "title": "住店偏好服务", "description": "授权保存结构化偏好以优化住店体验", "enabled": true, "locked": false }
+  ],
+  "faqs": [
+    { "question": "如何修改或取消预订？", "answer": "进入订单详情查看当前取消规则，符合条件时可直接提交申请。" },
+    { "question": "无感退房后还需要去前台吗？", "answer": "PMS 显示退房成功后可直接离店，房卡可按页面选择归还或不归还。" },
+    { "question": "积分什么时候到账？", "answer": "已完成并结清的订单通常在离店后 24 小时内到账。" },
+    { "question": "如何联系人工客服？", "answer": "可在致美管家页面选择“转人工”，或联系酒店服务电话。" }
+  ],
+  "conciergeKnowledge": [
+    { "id": "dining", "keywords": ["订餐", "点餐", "双人餐", "单人餐", "客房餐", "夜宵", "吃饭"], "reply": "可以，我可以协助您订餐。客房餐服务营业至23:30，预计35–45分钟送达；您可先选择菜品，如需双人搭配也可以继续告诉我口味和预算。", "title": "致美客房餐", "summary": "营业至23:30 · 预计35–45分钟送达", "actionView": "dining", "actionLabel": "去选择菜品" },
+    { "id": "breakfast", "keywords": ["早餐", "早饭", "双早", "早餐券"], "reply": "您本次入住已匹配致美双人早餐，权益为2位/晚，供应时间为06:30–10:00。用餐地点请以入住凭证或酒店现场指引为准。" },
+    { "id": "checkin", "keywords": ["几点入住", "入住时间", "提前入住", "办理入住"], "reply": "酒店标准入住时间为14:00。提前入住需结合当天净房情况确认；如您会提前抵达，我可以先为您记录到店时间。" },
+    { "id": "checkout", "keywords": ["几点退房", "退房时间", "延迟退房", "无感退房", "直接离店"], "reply": "酒店标准退房时间为12:00。您是铂金会员，本次可申请延迟退房至14:00；账单确认无误后也可以使用无感退房直接离店。", "title": "无感退房", "summary": "核对账单后在线退房，无需前往前台", "actionView": "checkout", "actionLabel": "查看退房流程" },
+    { "id": "extend", "keywords": ["续住", "多住一晚", "延住", "续订房间"], "reply": "可以为您查询续住房态与当日价格。续住是否保留原房需由酒店结合后续预订确认，确认前请勿直接延迟退房。", "title": "续住咨询", "summary": "查询实时房态、价格及是否保留原房", "actionView": "booking", "actionLabel": "查询房型" },
+    { "id": "wifi", "keywords": ["wifi", "Wi-Fi", "无线网", "网络密码", "上网"], "reply": "客房提供高速Wi‑Fi。请连接酒店客用网络，认证信息以房卡套或入住页面为准；如无法连接，我可以为您安排网络协助。" },
+    { "id": "parking", "keywords": ["停车", "停车场", "车位", "停车费", "充电桩"], "reply": "停车位置、收费和充电桩信息需要按门店当日配置确认。您可以点击右上角“转人工”，由前台提供最新停车指引。" },
+    { "id": "invoice", "keywords": ["发票", "开票", "抬头", "税号", "电子票"], "reply": "住宿和餐饮订单完成结算后可申请电子发票。您已保存企业与个人两类发票抬头，可在“我的”中核对抬头、税号和接收邮箱。" },
+    { "id": "laundry", "keywords": ["洗衣", "干洗", "熨烫", "洗衣袋"], "reply": "可以安排客衣送洗或熨烫服务。收费与送回时间会根据衣物类型确认，请将衣物放入洗衣袋并填写洗衣单，或告诉我需要处理的衣物。" },
+    { "id": "facilities", "keywords": ["健身房", "健身", "泳池", "游泳池", "会议室", "行政酒廊"], "reply": "酒店设施的开放时间和使用规则可能按当日运营调整。请告诉我您想使用的具体设施，我可以继续查询或为您转接前台确认。" },
+    { "id": "transport", "keywords": ["酒店地址", "怎么走", "导航", "机场", "火车站", "叫车", "出租车", "接送机"], "reply": "我可以协助查询酒店位置、叫车或接送机信息。当前门店详细地址和接送价格尚待运营配置，建议转人工获取准确路线与报价。" },
+    { "id": "bill", "keywords": ["账单", "消费明细", "房费", "押金", "付款", "支付"], "reply": "您可以在订单或无感退房页面核对住宿、餐饮及住店服务账单。如发现金额异常，请暂缓支付并转人工复核。", "title": "订单与账单", "summary": "查看住宿、餐饮、服务及退房记录", "actionView": "orders", "actionLabel": "查看订单" },
+    { "id": "order", "keywords": ["订单进度", "服务进度", "我的订单", "查询订单", "送到哪了"], "reply": "住宿、餐饮和住店服务的最新进度都汇总在“订单”页面，您也可以把订单号发给我继续查询。", "title": "我的订单", "summary": "实时查看住宿、餐饮与服务状态", "actionView": "orders", "actionLabel": "查看订单" },
+    { "id": "booking_change", "keywords": ["取消预订", "修改预订", "改日期", "取消房间", "退款"], "reply": "是否可以修改或取消需以订单对应的取消政策为准。请进入订单详情查看规则；符合条件时可提交申请，涉及退款的订单会原路退回。", "title": "预订订单", "summary": "查看取消政策与订单详情", "actionView": "orders", "actionLabel": "查看订单" },
+    { "id": "keycard", "keywords": ["房卡", "门卡", "打不开门", "房卡丢了", "电子房卡"], "reply": "如房卡无法使用或遗失，请携带有效身份证件联系前台核验身份后补办。为保障安全，请勿在聊天中发送完整证件号码。" },
+    { "id": "lost", "keywords": ["丢东西", "遗失物品", "失物招领", "落在房间", "找不到"], "reply": "请告诉我遗失物品名称、最后见到的位置和大致时间，我会记录并协助联系客房部查找。贵重物品请同时联系前台登记。" },
+    { "id": "noise", "keywords": ["太吵", "噪音", "隔壁很吵", "睡不着", "安静房间"], "reply": "抱歉影响了您的休息。请告诉我噪音来源和持续时间，我可以通知值班人员处理；如仍无法改善，可进一步协调安静房间。" },
+    { "id": "supplies", "keywords": ["拖鞋", "浴袍", "被子", "枕头", "婴儿床", "儿童用品", "充电器", "转换插头"], "reply": "可以协助补送常用客用品。请告诉我需要的物品和数量，我会确认库存并生成送物信息供您提交。" },
+    { "id": "smoking", "keywords": ["吸烟", "抽烟", "无烟房", "烟味"], "reply": "为保持客房环境，请遵守房间内的禁烟标识。如房间有烟味或需要了解指定吸烟区域，我可以通知酒店人员协助。" },
+    { "id": "pet", "keywords": ["宠物", "带狗", "带猫"], "reply": "宠物入住政策需按门店规定和宠物类型确认。请转人工并说明宠物种类、体型及入住日期，由酒店确认是否可以接待。" },
+    { "id": "medical", "keywords": ["生病", "受伤", "急救", "医院", "医生", "发烧", "不舒服", "120"], "reply": "如果情况紧急，请立即拨打120，并告知前台您的房号以便协助急救人员到达。非紧急情况可以告诉我症状和需要的帮助，我可协助联系前台、提供体温计或查询附近医疗机构。" },
+    { "id": "complaint", "keywords": ["投诉", "不满意", "服务不好", "服务太差", "太差了", "差评", "找经理", "意见反馈"], "reply": "很抱歉给您带来不好的体验。请告诉我具体问题、发生时间和您的期望处理方式，我会记录并为您转接值班经理跟进。" },
+    { "id": "allergy", "keywords": ["过敏", "忌口", "不吃辣", "清真", "素食"], "reply": "餐食可备注忌口与饮食偏好。涉及严重食物过敏时，请在下单前明确过敏原并转人工向餐厅再次确认，避免交叉接触风险。" }
+  ],
+  "rooms": [
+    {
+      "id": "deluxe-king",
+      "name": "豪华大床房",
+      "subtitle": "44㎡ · 1张1.8m大床 · 14–19层",
+      "price": 828,
+      "memberPrice": 758,
+      "breakfast": "双早",
+      "tag": "大床房",
+      "theme": "lake",
+      "image": "assets/rooms/ctrip-08.jpg",
+      "inventory": 3,
+      "maxGuests": 3,
+      "maxAdults": 2,
+      "maxChildren": 1,
+      "bedType": "king",
+      "executive": false,
+      "cancellable": true,
+      "area": "44㎡ · 14–19层",
+      "bed": "1张1.8m大床",
+      "description": "雅致暖色客房搭配独立浴缸与淋浴空间，适合商务出行和城市度假。",
+      "amenities": ["城市景观", "独立浴缸", "空气净化新风", "迷你吧", "高速Wi-Fi", "电动落地窗"],
+      "cancelPolicy": "入住日前一天18:00前可免费取消，之后取消需收取首晚房费。"
+    },
+    {
+      "id": "superior-twin",
+      "name": "高级双床房",
+      "subtitle": "40㎡ · 2张1.35m双人床 · 20–23层",
+      "price": 768,
+      "memberPrice": 698,
+      "breakfast": "双早",
+      "tag": "双床房",
+      "theme": "garden",
+      "image": "assets/rooms/ctrip-03.jpg",
+      "inventory": 5,
+      "maxGuests": 4,
+      "maxAdults": 3,
+      "maxChildren": 2,
+      "bedType": "twin",
+      "executive": false,
+      "cancellable": true,
+      "area": "40㎡ · 20–23层",
+      "bed": "2张1.35m双人床",
+      "description": "双床布局宽敞舒适，配备独立办公区、浴缸和干湿分离卫浴。",
+      "amenities": ["高层景观", "独立浴缸", "办公桌", "迷你吧", "高速Wi-Fi", "空气净化新风"],
+      "cancelPolicy": "入住日前一天18:00前可免费取消，之后取消需收取首晚房费。"
+    },
+    {
+      "id": "executive-king",
+      "name": "行政大床房",
+      "subtitle": "40–50㎡ · 1张2m特大床 · 14–26层",
+      "price": 898,
+      "memberPrice": 818,
+      "breakfast": "双早",
+      "tag": "高楼层",
+      "theme": "suite",
+      "image": "assets/rooms/ctrip-08.jpg",
+      "inventory": 2,
+      "maxGuests": 3,
+      "maxAdults": 2,
+      "maxChildren": 1,
+      "bedType": "king",
+      "executive": true,
+      "cancellable": false,
+      "area": "40–50㎡ · 14–26层",
+      "bed": "1张2m特大床",
+      "description": "行政楼层客房视野开阔，享专属欢迎礼遇和更安静的高楼层入住体验。",
+      "amenities": ["行政楼层", "城市景观", "独立浴缸", "欢迎水果", "高速Wi-Fi", "电动落地窗"],
+      "cancelPolicy": "会员专享优惠价，预订确认后不可取消或变更。"
+    },
+    {
+      "id": "boffo-suite",
+      "name": "铂菲朗套房",
+      "subtitle": "81㎡ · 1张2m特大床 · 20–23层",
+      "price": 1488,
+      "memberPrice": 1368,
+      "breakfast": "双早+欢迎水果",
+      "tag": "臻选套房",
+      "theme": "suite",
+      "image": "assets/rooms/ctrip-08.jpg",
+      "inventory": 1,
+      "maxGuests": 4,
+      "maxAdults": 2,
+      "maxChildren": 2,
+      "bedType": "king",
+      "executive": true,
+      "cancellable": true,
+      "area": "81㎡ · 20–23层",
+      "bed": "1张2m特大床",
+      "description": "独立起居空间与卧室分区设计，适合重视私密性与舒适度的长住宾客。",
+      "amenities": ["一室一厅", "行政楼层", "独立浴缸", "客厅会客区", "欢迎水果", "高速Wi-Fi"],
+      "cancelPolicy": "入住日前两天18:00前可免费取消，之后取消需收取首晚房费。"
+    }
+  ],
+  "menu": [
+    { "id": "m1", "category": "主厨推荐", "name": "龙井虾仁", "description": "时令河虾仁、明前龙井", "price": 128, "allergen": "含甲壳类", "sprite": 0 },
+    { "id": "m2", "category": "主厨推荐", "name": "松茸炉火饭", "description": "云南松茸、五常米", "price": 88, "allergen": "", "sprite": 1 },
+    { "id": "m6", "category": "主厨推荐", "name": "东坡焖肉", "description": "慢炖五花肉、花雕酒", "price": 98, "allergen": "含大豆", "sprite": 5 },
+    { "id": "m7", "category": "主厨推荐", "name": "蟹粉豆腐", "description": "蟹粉、嫩豆腐、高汤", "price": 108, "allergen": "含蟹类", "sprite": 6 },
+    { "id": "m3", "category": "深夜食堂", "name": "片儿川", "description": "雪菜、笋片、里脊", "price": 48, "allergen": "含麸质", "sprite": 2 },
+    { "id": "m8", "category": "深夜食堂", "name": "鸡汤小馄饨", "description": "清鸡汤、鲜肉馄饨", "price": 42, "allergen": "含麸质", "sprite": 7 },
+    { "id": "m10", "category": "深夜食堂", "name": "慢炖牛肉面", "description": "牛腩、时蔬、手工面", "price": 68, "allergen": "含麸质", "sprite": 9 },
+    { "id": "m4", "category": "深夜食堂", "name": "桂花酒酿小圆子", "description": "桂花蜜、手工小圆子", "price": 32, "allergen": "", "sprite": 3 },
+    { "id": "m5", "category": "轻食饮品", "name": "致美茶园冷萃", "description": "清香回甘，无糖", "price": 28, "allergen": "", "sprite": 4 },
+    { "id": "m9", "category": "轻食饮品", "name": "时令鲜果盘", "description": "六种当季鲜果", "price": 58, "allergen": "", "sprite": 8 },
+    { "id": "m11", "category": "轻食饮品", "name": "冰镇藕片", "description": "脆藕、轻辣酸汁", "price": 36, "allergen": "", "sprite": 10 },
+    { "id": "m12", "category": "轻食饮品", "name": "抹茶提拉米苏", "description": "宇治抹茶、马斯卡彭", "price": 46, "allergen": "含乳制品", "sprite": 11 }
+  ],
+  "services": [
+    { "id": "clean", "icon": "✦", "name": "客房清洁", "hint": "立即清洁或预约时间" },
+    { "id": "repair", "icon": "⚒", "name": "设施报修", "hint": "空调、灯具、电视等" },
+    { "id": "delivery", "icon": "□", "name": "送物到房", "hint": "洗漱品、饮用水、床品" },
+    { "id": "wake", "icon": "◷", "name": "叫醒服务", "hint": "设置您的专属叫醒" },
+    { "id": "luggage", "icon": "▣", "name": "行李服务", "hint": "寄存或行李运送" },
+    { "id": "other", "icon": "…", "name": "其他需求", "hint": "告诉我们您的需求" }
+  ],
+  "orders": [
+    { "id": "BKG202607310018", "type": "booking", "title": "致美行政大床房", "meta": "8月2日 — 8月4日 · 2晚", "status": "在住中", "amount": 2396 },
+    { "id": "SV202607310126", "type": "service", "title": "送物到房 · 矿泉水2瓶", "meta": "房间 1608 · 预计15分钟送达", "status": "处理中", "amount": 0 }
+  ],
+  "notices": [
+    { "title": "住店提醒", "body": "您正在入住致美行政大床房，退房时间为8月4日 12:00。", "time": "10:24" },
+    { "title": "服务进度", "body": "您申请的矿泉水正在送往房间。", "time": "09:48" }
+  ]
+}
